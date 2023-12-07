@@ -1,7 +1,30 @@
-Welcome to the naming-convention wiki!
-Para evitar confusiones y garantizar la interoperabilidad entre idiomas, siga estas reglas con respecto al uso de abreviaturas:
+### Tabla resumen de convensión de nombres
+Las siguientes reglas describen las pautas de nomenclatura para diferentes objetos:
 
-- No utilice abreviaturas ni contracciones como parte de los nombres de los identificadores. Por ejemplo, use `GetWindow` en lugar de `GetWin`.
-- No utilice siglas que no sean generalmente aceptadas en el campo de la informática.
-- Cuando corresponda, use acrónimos conocidos para reemplazar los nombres de frases largas. Por ejemplo, utilícelo `UI` para la interfaz de usuario y `OLAP` para el procesamiento analítico en línea.
-- Cuando use acrónimos, use el Pascal Case para los acrónimos de más de dos caracteres. Por ejemplo, use `HtmlButton`. Sin embargo, debe escribir en mayúsculas los acrónimos que constan de solo dos caracteres, ejemplo `System.IO` en lugar de `System.Io`.
+
+| Object Name               | Notation    | Plural | Example                 |
+|:--------------------------|:------------|:-------|:------------------------|
+| Namespace name            | Pascal Case |        | `Wiki.Example.Namespace`
+| Class name                | Pascal Case | No     | `MyClass`
+| Constructor name          | Pascal Case | No     | `Class`
+| Method name               | Pascal Case |        | `MyMethod`
+| Method arguments          | camel Case  |        | `parameter`
+| Local variables           | camel Case  | Yes    | `myVar`
+| Constants name            | Pascal Case | No     | `Constant`
+| Field name                | camel Case  |        | `name`
+| Properties name           | Pascal Case |        | `Name`
+| Delegate name             | Pascal Case | No     | `Delegate`
+| Enum type name            | Pascal Case | Yes    | `Enumeration`
+
+
+
+####Reglas generales:
+- Use abreviaturas solo en los casos indispensables y siguiendo las pautas descriptas en la sección **_abbreviations_**.
+- No utilice la [notación húngara](https://es.wikipedia.org/wiki/Notaci%C3%B3n_h%C3%BAngara).
+
+
+
+####Official Reference
+- [MSDN General Naming Conventions](https://docs.microsoft.com/en-us/dotnet/standard/design-guidelines/general-naming-conventions?redirectedfrom=MSDN)
+- [MSDN Naming Guidelines](https://docs.microsoft.com/en-us/previous-versions/dotnet/netframework-1.1/xzf533w0(v=vs.71)?redirectedfrom=MSDN)
+- [MSDN Framework Design Guidelines](https://docs.microsoft.com/en-us/dotnet/standard/design-guidelines/?redirectedfrom=MSDN)
