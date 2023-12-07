@@ -1,0 +1,9 @@
+Property-Naming-Guidelines
+Method-Naming-Guidelines
+Parameter-Naming-Guidelines
+Field-Naming-Guidelines
+Enumeration-Type-Naming-Guidelines
+Interface-Naming-Guidelines
+Class-Naming-Guidelines
+Namespace-Naming-Guidelines
+abbreviations
