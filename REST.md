@@ -7,6 +7,8 @@ _**Correcto:**_ `http://api.example/customers`
 
 _**Incorrecto:**_ `http://api.example/getcustomers`
 
+_**Incorrecto:**_ `http://api.example/customers/getlist`
+
 
 El movito por el cual los sustantivos deberían ser preferiblemente el plurar se debe a que las uri representan colecciones de datos.
 En el caso de necesitar nombres compuestos se debe utilizar un guión medio.
