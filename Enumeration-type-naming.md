@@ -5,7 +5,7 @@ Las siguientes reglas describen las pautas de nomenclatura para las enumeracione
 - Use un nombre singular para la mayoría de los tipos de **Enum**, pero use un nombre plural para los tipos de **Enum** que son campos de bits.
 - Siempre agregue el atributo  `[Flags]` para un tipo de enumeración de campo de bits.
 
-####Importante:
+#### Importante:
 Nunca debe crear un tipo de enumeración cuyo tipo subyacente no sea `Integer` o `Char`. Aunque puede crear un tipo de enumeración de este tipo mediante la reflexión, las llamadas a métodos que usan el tipo resultante no son confiables y también pueden generar excepciones adicionales.
 
 
