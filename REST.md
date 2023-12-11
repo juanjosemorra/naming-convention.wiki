@@ -10,7 +10,7 @@ _**Incorrecto:**_ `http://api.example/getcustomers`
 _**Incorrecto:**_ `http://api.example/customers/getlist`
 
 
-El movito por el cual los sustantivos deberían ser preferiblemente el plurar se debe a que las uri representan colecciones de datos.
+El movito por el cual los sustantivos deberían ser preferiblemente en plurar se debe a que las uri representan colecciones de datos.
 En el caso de necesitar nombres compuestos se debe utilizar un guión medio.
 _**Ejemplo:**_ `http://api.example/premium-customers`
 
@@ -19,7 +19,7 @@ _**Ejemplo:**_ `http://api.example/premium-customers`
 1. Collection: Listado de recursos: `http://api.example/customers`
 
 1. Instance/Document: Recurso particular: `http://api.example/customers/{customerId}`
-1. Controller: Representación de acciones que no modifican el estado de un recurso o modelado una acción.
+1. Controller: Representación de acciones que no modifican el estado de un recurso o modelado de una acción.
 
     **_Ejecutar proceso batch:_** `http://api.example/customers/notification`
 
