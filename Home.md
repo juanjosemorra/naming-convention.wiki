@@ -24,7 +24,7 @@ Las siguientes reglas describen las pautas de nomenclatura para diferentes objet
 
 
 
-#### Official Reference
+#### Official Reference:
 - [MSDN General Naming Conventions](https://docs.microsoft.com/en-us/dotnet/standard/design-guidelines/general-naming-conventions?redirectedfrom=MSDN)
 - [MSDN Naming Guidelines](https://docs.microsoft.com/en-us/previous-versions/dotnet/netframework-1.1/xzf533w0(v=vs.71)?redirectedfrom=MSDN)
 - [MSDN Framework Design Guidelines](https://docs.microsoft.com/en-us/dotnet/standard/design-guidelines/?redirectedfrom=MSDN)
