@@ -23,5 +23,5 @@ Las siguientes reglas describen las pautas de nomenclatura para diferentes objet
 | Synonym 						| Pascal Case 		| 128 	| syn_   | No 		| `syn_LogicalName`  
 | Linked server 				| Upper Snake Case 	| 128 	| LS_    | No 		| `LS_LOCATION_SERVER`  
 
-####Reglas generales:
+#### Reglas generales:
 - Para los casos donde necesite utilizar tablas de historial pero cuente con una versión igual o mayor a SQL Server 2016 deberá optar por utilizar tablas [temporales versionadas por el sistema](https://docs.microsoft.com/en-us/sql/relational-databases/tables/temporal-tables?view=sql-server-ver16).
