@@ -18,13 +18,13 @@ Las siguientes reglas describen las pautas de nomenclatura para diferentes objet
 
 
 
-####Reglas generales:
+#### Reglas generales:
 - Use abreviaturas solo en los casos indispensables y siguiendo las pautas descriptas en la sección **_abbreviations_**.
 - No utilice la [notación húngara](https://es.wikipedia.org/wiki/Notaci%C3%B3n_h%C3%BAngara).
 
 
 
-####Official Reference
+#### Official Reference
 - [MSDN General Naming Conventions](https://docs.microsoft.com/en-us/dotnet/standard/design-guidelines/general-naming-conventions?redirectedfrom=MSDN)
 - [MSDN Naming Guidelines](https://docs.microsoft.com/en-us/previous-versions/dotnet/netframework-1.1/xzf533w0(v=vs.71)?redirectedfrom=MSDN)
 - [MSDN Framework Design Guidelines](https://docs.microsoft.com/en-us/dotnet/standard/design-guidelines/?redirectedfrom=MSDN)
